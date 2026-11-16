@@ -9,4 +9,4 @@ myarray[2][4]=6;
 int** make2darray(int rows, int cols)
 {
 int **x,i;
-malloc(x,rows * sizeof(*x);;
+malloc(x,rows * sizeof(*x));;
