@@ -43,5 +43,6 @@ n=n-1;
 printf("permutation are:\n");
 perm(list,0,n);
 free(list);
+return 0;
 }
 
