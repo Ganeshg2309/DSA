@@ -1,3 +1,4 @@
+
 #include<stdio.h>
 #define max_size 100
 float sum(float list[], int n);
@@ -16,7 +17,6 @@ input[i]=i;
 answer=sum(input,max_size);
 printf("the sum is %f \n",answer);
 }
-
 
 
 

@@ -16,5 +16,5 @@ for(i=0;i<4;i++)
 printf("%d\n",p[i]);
 }
 free(p);
-return;
+return 0;
 }

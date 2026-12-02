@@ -24,7 +24,7 @@ fprintf(stderr,"improper value");
 exit(EXIT_FAILURE);
 }
 else
-list=(float *)malloc(n*sizeof(float));
+list=(float *) malloc(n*sizeof(float));
 
 for(i=0;i<n;i++){
 list[i]=rand();}

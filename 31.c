@@ -1,6 +1,11 @@
 #include<stdio.h>
 #include<stdlib.h>
-void main() { int *p; int i; int n; printf("enter your no of numbers to enter");
+int main() 
+{
+int *p; 
+int i; 
+int n; 
+printf("enter your no of numbers to enter");
 scanf("%d",&n);
 if(n>=1)
 {
@@ -14,5 +19,6 @@ else
 {
 printf("no memory avilabe");
 }
+return 0;
 }
 
