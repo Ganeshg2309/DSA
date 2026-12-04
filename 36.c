@@ -1,9 +1,9 @@
 #include<stdio.h>
 #include<stdlib.h>
 
-int** make2darray(int rows,int cols)
+int **make2darray(int rows,int cols)
 {
-int** x=malloc((size_t) rows*sizeof(*x));
+int **x=malloc((size_t) rows*sizeof(*x));
 if(x==NULL)
 {
 return NULL;
@@ -29,7 +29,7 @@ return x;
 int main(void)
 {
 int rows=5,cols=10;
-int** myarray=make2darray(rows,cols);
+int **myarray=make2darray(rows,cols);
 if(myarray==NULL)
 {
 fprintf(stderr, "memmory alloacation is failed \n");
